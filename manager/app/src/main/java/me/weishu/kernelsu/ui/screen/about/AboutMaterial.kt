@@ -76,7 +76,7 @@ fun AboutScreenMaterial(
                         modifier = Modifier
                             .size(80.dp)
                             .clip(RoundedCornerShape(16.dp))
-                            .background(Color.White)
+                            .background(Color(0xFFDB6F4E))
                     ) {
                         Image(
                             painter = painterResource(id = R.drawable.ic_launcher_foreground),
