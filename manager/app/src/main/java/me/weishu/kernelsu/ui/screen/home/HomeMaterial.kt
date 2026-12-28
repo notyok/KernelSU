@@ -5,7 +5,10 @@ import androidx.compose.animation.expandVertically
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.shrinkVertically
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -24,6 +27,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.automirrored.filled.MenuBook
+import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material.icons.filled.DeveloperBoard
 import androidx.compose.material.icons.filled.FilterList
 import androidx.compose.material.icons.filled.Fingerprint
@@ -54,8 +58,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.UriHandler
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.Dp
@@ -263,7 +269,22 @@ private fun StatusCard(
                 }
             }
         ) {
-            ListItem(
+            Box(modifier = Modifier.fillMaxWidth()) {
+                if (ksuActive) {
+                    Image(
+                        painter = painterResource(id = R.drawable.ty_working_banner),
+                        contentDescription = null,
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier.matchParentSize(),
+                        alpha = 0.28f,
+                    )
+                    Box(
+                        modifier = Modifier
+                            .matchParentSize()
+                            .background(containerColor.copy(alpha = 0.55f))
+                    )
+                }
+                ListItem(
                 modifier = Modifier,
                 leadingContent = {
                     Icon(statusIcon, contentDescription = statusTitle)
@@ -321,6 +342,7 @@ private fun StatusCard(
                     }
                 },
             )
+            }
         }
     }
 }
@@ -361,8 +383,20 @@ private fun SupportLinks(
     modifier: Modifier = Modifier,
 ) {
     val learnMoreUrl = stringResource(R.string.home_learn_kernelsu_url)
+    val telegramUrl = stringResource(R.string.tycoon_telegram_url)
 
     SegmentedColumn(modifier = modifier.fillMaxWidth()) {
+        item {
+            SegmentedListItem(
+                onClick = { onOpenUrl(telegramUrl) },
+                headlineContent = { Text(stringResource(R.string.tycoon_telegram_title)) },
+                supportingContent = { Text(stringResource(R.string.tycoon_telegram_summary)) },
+                leadingContent = {
+                    Icon(Icons.AutoMirrored.Filled.Send, stringResource(R.string.tycoon_telegram_title))
+                },
+                trailingContent = { Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null) },
+            )
+        }
         item {
             SegmentedListItem(
                 onClick = { onOpenUrl("https://patreon.com/weishu") },

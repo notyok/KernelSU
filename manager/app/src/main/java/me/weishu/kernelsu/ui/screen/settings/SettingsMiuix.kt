@@ -299,6 +299,23 @@ fun SettingPagerMiuix(
 
                     Card(
                         modifier = Modifier
+                            .padding(top = 12.dp)
+                            .fillMaxWidth(),
+                    ) {
+                        ArrowPreference(
+                            title = stringResource(id = R.string.tycoon_file_manager),
+                            summary = stringResource(id = R.string.tycoon_file_manager_summary),
+                            onClick = actions.onOpenFileManager,
+                        )
+                        ArrowPreference(
+                            title = stringResource(id = R.string.tycoon_cleaner),
+                            summary = stringResource(id = R.string.tycoon_cleaner_summary),
+                            onClick = actions.onOpenTycoOnTools,
+                        )
+                    }
+
+                    Card(
+                        modifier = Modifier
                             .padding(vertical = 12.dp)
                             .fillMaxWidth(),
                     ) {

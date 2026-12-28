@@ -16,8 +16,8 @@ fun AboutScreen() {
     val uriHandler = LocalUriHandler.current
     val htmlString = stringResource(
         id = R.string.about_source_code,
-        "<b><a href=\"https://github.com/tiann/KernelSU\">GitHub</a></b>",
-        "<b><a href=\"https://t.me/KernelSU\">Telegram</a></b>"
+        "<b><a href=\"https://github.com/notyok/KernelSU\">GitHub (TycoOn37)</a></b>",
+        "<b><a href=\"https://t.me/Night37777\">Telegram (@Night37777)</a></b>"
     )
     val state = AboutUiState(
         title = stringResource(R.string.about),

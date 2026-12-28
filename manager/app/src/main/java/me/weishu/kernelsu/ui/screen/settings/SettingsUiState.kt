@@ -81,5 +81,7 @@ data class SettingsScreenActions(
     val onSetEnableWebDebugging: (Boolean) -> Unit,
     val onSetAutoJailbreak: (Boolean) -> Unit,
     val onSetUseSoftReboot: (Boolean) -> Unit,
+    val onOpenFileManager: () -> Unit,
+    val onOpenTycoOnTools: () -> Unit,
     val onOpenAbout: () -> Unit,
 )

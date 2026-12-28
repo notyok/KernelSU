@@ -3,7 +3,7 @@
     <string name="home">Home</string>
     <string name="home_not_installed">Not installed</string>
     <string name="home_click_to_install">Tap to install</string>
-    <string name="home_working">Working</string>
+    <string name="home_working">Ty.working</string>
     <string name="home_working_version">Version: %s</string>
     <string name="home_lkm_update_available">A newer bundled LKM is available. Tap to update.</string>
     <string name="home_lkm_custom">Custom</string>
@@ -98,10 +98,10 @@
     <string name="show_system_apps">Show system apps</string>
     <string name="send_log">Send logs</string>
     <string name="safe_mode">Safe mode</string>
-    <string name="jailbreak_mode">Jailbreak mode</string>
-    <string name="home_jailbreak">Jailbreak</string>
-    <string name="jailbreak_timeout">Jailbreak may have failed, please check logs</string>
-    <string name="jailbreak_reboot_warning">You are in Jailbreak mode. Rebooting will lose root access, and you will have to jailbreak again after the device starts up. Reboot anyway?</string>
+    <string name="jailbreak_mode">TycoOn Mode</string>
+    <string name="home_jailbreak">TycoOn Mode</string>
+    <string name="jailbreak_timeout">TycoOn Mode may have failed, please check logs</string>
+    <string name="jailbreak_reboot_warning">You are in TycoOn Mode. Rebooting will lose root access, and you will have to re-enable TycoOn Mode after the device starts up. Reboot anyway?</string>
     <string name="safe_mode_module_disabled">Module installation is disabled in safe mode</string>
     <string name="reboot_to_apply">Reboot to take effect</string>
     <string name="module_magisk_conflict">Modules are unavailable due to a conflict with Magisk!</string>
@@ -195,7 +195,7 @@
     <string name="download_probe_failed">Failed to probe the image: %1$s</string>
     <string name="install_inactive_slot">Install to inactive slot (After OTA)</string>
     <string name="install_inactive_slot_warning">Your device will be **FORCED** to boot to the current inactive slot after a reboot!\nOnly use this option after OTA is done.\nContinue?</string>
-    <string name="jailbreak_flash_warning">You are in **Jailbreak mode**. Flashing a partition on a device with a **locked bootloader** will break AVB (Android Verified Boot) and may cause the device to **fail to boot**.\n\nMake sure your bootloader is unlocked before proceeding!</string>
+    <string name="jailbreak_flash_warning">You are in **TycoOn Mode**. Flashing a partition on a device with a **locked bootloader** will break AVB (Android Verified Boot) and may cause the device to **fail to boot**.\n\nMake sure your bootloader is unlocked before proceeding!</string>
     <string name="jailbreak_flash_warning_countdown">Continue (%1$d)</string>
     <string name="install_next">Next</string>
     <string name="install_select_partition">Select partition</string>
@@ -303,7 +303,7 @@
     <string name="settings_enable_blur_summary">Enable blur effect for top and bottom bars.</string>
     <string name="settings_floating_bottom_bar">Floating bottom bar</string>
     <string name="show_only_primary_user_apps">Show only primary user apps</string>
-    <string name="settings_auto_jailbreak">Auto jailbreak</string>
+    <string name="settings_auto_jailbreak">Auto TycoOn Mode</string>
     <string name="settings_auto_jailbreak_summary">Automatically use Magica to escalate privileges when Permissive SELinux is detected at boot. Requires granting autostart permission to this app.</string>
     <string name="settings_soft_reboot">Soft restart instead of reboot</string>
     <string name="settings_soft_reboot_summary">Use soft restart instead of a full reboot when installing, updating, or toggling modules.</string>
@@ -376,4 +376,42 @@
     <string name="script_param_below_min">Must be at least %d</string>
     <string name="script_param_above_max">Must be at most %d</string>
     <string name="script_param_invalid">Invalid value</string>
+    <!-- TycoOn Manager -->
+    <string name="tycoon_telegram_title">TycoOn37 Telegram</string>
+    <string name="tycoon_telegram_summary">Contact @Night37777 on Telegram</string>
+    <string name="tycoon_telegram_url" translatable="false">https://t.me/Night37777</string>
+    <string name="tycoon_fork_github_url" translatable="false">https://github.com/notyok/KernelSU</string>
+    <string name="tycoon_tools_title">TycoOn Tools</string>
+    <string name="tycoon_file_manager">Root File Manager</string>
+    <string name="tycoon_file_manager_summary">Browse root directories, move, replace, rename, chmod, and run scripts</string>
+    <string name="tycoon_cleaner">TycoOn Cleaner &amp; Diagnostics</string>
+    <string name="tycoon_cleaner_summary">Bundled TycoOn Cleaner module, soft-reboot diagnostics, and reboot controls</string>
+    <string name="tycoon_cleaner_install">Install Bundled Module</string>
+    <string name="tycoon_cleaner_run">Run Cleaner Script</string>
+    <string name="tycoon_cleaner_confirm_title">Run TycoOn Cleaner?</string>
+    <string name="tycoon_cleaner_confirm_body">This executes the bundled cleanup script with root privileges (clears targeted app/usage/appops/batterystats data and resets android_id). Optionally choose a reboot afterwards.</string>
+    <string name="tycoon_soft_reboot_diag">Soft-Reboot Diagnostics</string>
+    <string name="tycoon_soft_reboot_run">Trigger Soft Reboot</string>
+    <string name="tycoon_full_reboot_run">Trigger Full Reboot</string>
+    <string name="tycoon_refresh">Refresh</string>
+    <string name="tycoon_np_manager">NP Manager</string>
+    <string name="tycoon_np_manager_summary">Launch NP Manager if installed (external 121 MB APK cannot be embedded as source)</string>
+    <string name="tycoon_np_not_installed">NP Manager is not installed on this device</string>
+    <string name="fm_empty">Directory is empty</string>
+    <string name="fm_new_file">New File</string>
+    <string name="fm_new_folder">New Folder</string>
+    <string name="fm_copy">Copy</string>
+    <string name="fm_cut">Move (Cut)</string>
+    <string name="fm_paste">Paste</string>
+    <string name="fm_rename">Rename</string>
+    <string name="fm_delete">Delete</string>
+    <string name="fm_chmod">Permissions</string>
+    <string name="fm_edit">View / Edit</string>
+    <string name="fm_execute">Execute</string>
+    <string name="fm_cancel">Cancel</string>
+    <string name="fm_confirm">Confirm</string>
+    <string name="fm_save">Save</string>
+    <string name="fm_overwrite_title">Replace existing item?</string>
+    <string name="fm_overwrite_body">"%1$s" already exists in this folder. Replace it?</string>
 </resources>
+

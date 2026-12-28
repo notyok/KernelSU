@@ -17,11 +17,13 @@ import androidx.compose.material.icons.automirrored.filled.Rule
 import androidx.compose.material.icons.filled.Adb
 import androidx.compose.material.icons.filled.AdminPanelSettings
 import androidx.compose.material.icons.filled.BugReport
+import androidx.compose.material.icons.filled.CleaningServices
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Description
 import androidx.compose.material.icons.filled.DeveloperMode
 import androidx.compose.material.icons.filled.DisplaySettings
 import androidx.compose.material.icons.filled.FlashOn
+import androidx.compose.material.icons.filled.Folder
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.LayersClear
 import androidx.compose.material.icons.filled.Palette
@@ -342,6 +344,44 @@ fun SettingPagerMaterial(
                     )
                 )
             }
+
+            SegmentedColumn(
+                modifier = Modifier.padding(start = 16.dp, end = 16.dp, bottom = 13.dp),
+                content = listOf(
+                    {
+                        SegmentedListItem(
+                            onClick = actions.onOpenFileManager,
+                            headlineContent = { Text(stringResource(id = R.string.tycoon_file_manager)) },
+                            supportingContent = { Text(stringResource(id = R.string.tycoon_file_manager_summary)) },
+                            leadingContent = {
+                                Icon(
+                                    Icons.Filled.Folder,
+                                    stringResource(id = R.string.tycoon_file_manager)
+                                )
+                            },
+                            trailingContent = {
+                                Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null)
+                            },
+                        )
+                    },
+                    {
+                        SegmentedListItem(
+                            onClick = actions.onOpenTycoOnTools,
+                            headlineContent = { Text(stringResource(id = R.string.tycoon_cleaner)) },
+                            supportingContent = { Text(stringResource(id = R.string.tycoon_cleaner_summary)) },
+                            leadingContent = {
+                                Icon(
+                                    Icons.Filled.CleaningServices,
+                                    stringResource(id = R.string.tycoon_cleaner)
+                                )
+                            },
+                            trailingContent = {
+                                Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null)
+                            },
+                        )
+                    }
+                )
+            )
 
             SegmentedColumn(
                 modifier = Modifier.padding(start = 16.dp, end = 16.dp, bottom = 13.dp),

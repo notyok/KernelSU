@@ -59,6 +59,8 @@ fun SettingPager(
         onSetEnableWebDebugging = viewModel::setEnableWebDebugging,
         onSetAutoJailbreak = viewModel::setAutoJailbreak,
         onSetUseSoftReboot = viewModel::setUseSoftReboot,
+        onOpenFileManager = { navigator.push(Route.FileManager) },
+        onOpenTycoOnTools = { navigator.push(Route.TycoOnTools) },
         onOpenAbout = { navigator.push(Route.About) },
     )
 

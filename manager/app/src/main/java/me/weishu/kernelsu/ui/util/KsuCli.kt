@@ -575,7 +575,10 @@ private fun readMagic(channel: DataSourceChannel): String {
 
 fun reboot(reason: String = "") {
     if (reason == "soft_reboot") {
-        execKsud("soft-reboot", true, true)
+        val ok = execKsud("soft-reboot", true, true)
+        if (!ok) {
+            Log.e("KernelSU", "ksud soft-reboot failed; check Soft-Reboot Diagnostics in TycoOn Tools")
+        }
         return
     }
     val shell = getRootShell()

@@ -88,6 +88,7 @@ import me.weishu.kernelsu.ui.screen.about.AboutScreen
 import me.weishu.kernelsu.ui.screen.appprofile.AppProfileScreen
 import me.weishu.kernelsu.ui.screen.colorpalette.ColorPaletteScreen
 import me.weishu.kernelsu.ui.screen.executemoduleaction.ExecuteModuleActionScreen
+import me.weishu.kernelsu.ui.screen.filemanager.FileManagerScreen
 import me.weishu.kernelsu.ui.screen.flash.FlashScreen
 import me.weishu.kernelsu.ui.screen.home.HomePager
 import me.weishu.kernelsu.ui.screen.install.InstallScreen
@@ -100,6 +101,7 @@ import me.weishu.kernelsu.ui.screen.sulog.SulogScreen
 import me.weishu.kernelsu.ui.screen.superuser.SuperUserPager
 import me.weishu.kernelsu.ui.screen.template.AppProfileTemplateScreen
 import me.weishu.kernelsu.ui.screen.templateeditor.TemplateEditorScreen
+import me.weishu.kernelsu.ui.screen.tycoontools.TycoOnToolsScreen
 import me.weishu.kernelsu.ui.theme.KernelSUTheme
 import me.weishu.kernelsu.ui.theme.LocalColorMode
 import me.weishu.kernelsu.ui.theme.LocalEnableBlur
@@ -292,6 +294,8 @@ class MainActivity : ComponentActivity() {
                                     },
                                 )
                             }
+                            entry<Route.FileManager>(swipeDismiss = swipeDismiss) { FileManagerScreen() }
+                            entry<Route.TycoOnTools>(swipeDismiss = swipeDismiss) { TycoOnToolsScreen() }
                             entry<Route.Home>(swipeDismiss = swipeDismiss) { mainScreenEntry(it) }
                             entry<Route.SuperUser>(swipeDismiss = swipeDismiss) { mainScreenEntry(it) }
                             entry<Route.Module>(swipeDismiss = swipeDismiss) { mainScreenEntry(it) }
