@@ -278,7 +278,7 @@ private fun AboutContent(
                         scaleX = 1 - (iconProgress * 0.05f)
                         scaleY = 1 - (iconProgress * 0.05f)
                     }
-                    .background(Color(0xFFDB6F4E))
+                    .background(Color(0xFF335FFF))
                     .onGloballyPositioned { coordinates ->
                         if (iconY != 0f) return@onGloballyPositioned
                         val y = coordinates.positionInWindow().y

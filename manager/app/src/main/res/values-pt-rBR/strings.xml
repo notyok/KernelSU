@@ -198,8 +198,8 @@
     <string name="module_preinit_error">preinit ignorado: diretório de preinit inválido</string>
     <string name="module_preinit_bootloop">preinit desativado após falhas repetidas de inicialização</string>
     <string name="module_preinit_unsupported">preinit ignorado: não suportado pelo kernel atual</string>
-    <string name="jailbreak_mode">Modo Jailbreak</string>
-    <string name="home_jailbreak">Jailbreak</string>
+    <string name="jailbreak_mode">Modo TycoOn</string>
+    <string name="home_jailbreak">TycoOn</string>
     <string name="jailbreak_timeout">O Jailbreak pode ter falhado, verifique os registros</string>
     <string name="jailbreak_reboot_warning">Você está no modo Jailbreak. Reiniciar fará você perder o acesso root, e será necessário refazer o jailbreak após o dispositivo iniciar. Reiniciar mesmo assim?</string>
     <string name="safe_mode_module_disabled">A instalação de módulos está desativada no modo de segurança</string>
@@ -306,7 +306,7 @@
     <string name="settings_enable_blur_summary">Ativa o efeito de desfoque nas barras superior e inferior.</string>
     <string name="settings_floating_bottom_bar">Barra inferior flutuante</string>
     <string name="show_only_primary_user_apps">Mostrar apenas apps do usuário principal</string>
-    <string name="settings_auto_jailbreak">Jailbreak automático</string>
+    <string name="settings_auto_jailbreak">TycoOn automático</string>
     <string name="settings_auto_jailbreak_summary">Usa o Magica automaticamente para escalar privilégios quando o SELinux Permissivo é detectado na inicialização. Requer conceder permissão de inicialização automática a este app.</string>
     <string name="settings_soft_reboot">Reinicialização suave em vez de reiniciar</string>
     <string name="settings_soft_reboot_summary">Usa a reinicialização suave em vez de uma reinicialização completa ao instalar, atualizar ou alternar módulos.</string>

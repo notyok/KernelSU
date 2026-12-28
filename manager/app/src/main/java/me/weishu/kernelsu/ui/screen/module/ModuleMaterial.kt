@@ -596,7 +596,7 @@ private fun ModuleShortcutSheet(
                     Box(
                         modifier = Modifier
                             .size(100.dp)
-                            .background(Color(0xFFDB6F4E))
+                            .background(Color(0xFF335FFF))
                     )
                     Image(
                         painter = painterResource(id = R.drawable.ic_launcher_foreground),

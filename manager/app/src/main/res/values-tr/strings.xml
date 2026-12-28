@@ -148,8 +148,8 @@
     <string name="settings_kernel_umount">Kernel bağlantısını kes</string>
     <string name="settings_kernel_umount_summary">KernelSU tarafından kontrol edilen çekirdek seviyesinde bağlantı kesme davranışı.</string>
     <string name="reboot_soft">Soft restart</string>
-    <string name="jailbreak_mode">Jailbreak modu</string>
-    <string name="home_jailbreak">Jailbreak</string>
+    <string name="jailbreak_mode">TycoOn modu</string>
+    <string name="home_jailbreak">TycoOn</string>
     <string name="jailbreak_timeout">Jailbreak işlemi başarısız olmuş olabilir, lütfen günlükleri kontrol edin</string>
     <string name="safe_mode_module_disabled">Güvenli modda modül yükleme devre dışı bırakılmıştır</string>
     <string name="module_action_success">Modül işlemi başarıyla gerçekleştirildi.</string>
@@ -235,7 +235,7 @@
     <string name="settings_enable_blur_summary">Üst ve alt çubuklar için bulanıklaştırma efektini etkinleştir</string>
     <string name="settings_floating_bottom_bar">Yüzen alt çubuk</string>
     <string name="show_only_primary_user_apps">Yalnızca birincil kullanıcı uygulamalarını göster</string>
-    <string name="settings_auto_jailbreak">Otomatik jailbreak</string>
+    <string name="settings_auto_jailbreak">Otomatik TycoOn</string>
     <string name="settings_auto_jailbreak_summary">Önyükleme sırasında Permissive SELinux algılandığında, ayrıcalıkları yükseltmek için otomatik olarak Magica kullanılır. Bunun için bu uygulamaya otomatik başlatma izni verilmesi gerekir.</string>
     <string name="allow_shell">Shell\'e her zaman root erişimi ver</string>
     <string name="allow_shell_summary">adb shell\'in su komutunu çalıştırmasına her zaman izin verin. Bu seçeneği kesinlikle gerekli olmadıkça etkinleştirmeyin.</string>

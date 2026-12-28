@@ -66,8 +66,8 @@
     <string name="show_system_apps">顯示系統 App</string>
     <string name="send_log">傳送日誌</string>
     <string name="safe_mode">安全模式</string>
-    <string name="jailbreak_mode">越獄模式</string>
-    <string name="home_jailbreak">越獄</string>
+    <string name="jailbreak_mode">TycoOn 模式</string>
+    <string name="home_jailbreak">TycoOn</string>
     <string name="jailbreak_timeout">越獄可能失敗，請檢查日誌</string>
     <string name="jailbreak_reboot_warning">現正處於越獄模式，重新啟動將失去 Root 權限，開機後需重新越獄。確定要重啟嗎？</string>
     <string name="safe_mode_module_disabled">安全模式下禁止安裝模組</string>
@@ -267,7 +267,7 @@
     <string name="settings_enable_blur_summary">啟用頂部及底部欄的模糊效果</string>
     <string name="settings_floating_bottom_bar">懸浮底部欄</string>
     <string name="show_only_primary_user_apps">僅顯示主要使用者 App</string>
-    <string name="settings_auto_jailbreak">自動越獄</string>
+    <string name="settings_auto_jailbreak">自動 TycoOn</string>
     <string name="settings_auto_jailbreak_summary">開機時若偵測到寬容模式 SELinux，將自動使用 Magica 提升權限（需授予本程式背景啟動權限）</string>
     <string name="settings_soft_reboot">以軟重啟替代重新啟動</string>
     <string name="settings_soft_reboot_summary">安裝、更新或開關模組時以軟重啟替代完整重新啟動</string>

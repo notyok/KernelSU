@@ -98,8 +98,8 @@
     <string name="show_system_apps">Mostrar aplicaciones del sistema</string>
     <string name="send_log">Enviar registros</string>
     <string name="safe_mode">Modo seguro</string>
-    <string name="jailbreak_mode">Modo jailbreak</string>
-    <string name="home_jailbreak">Jailbreak</string>
+    <string name="jailbreak_mode">Modo TycoOn</string>
+    <string name="home_jailbreak">TycoOn</string>
     <string name="jailbreak_timeout">Puede que el jailbreak haya fallado; revisa los registros</string>
     <string name="jailbreak_reboot_warning">Estás en modo jailbreak. Al reiniciar perderás el acceso root y tendrás que volver a hacer jailbreak cuando el dispositivo arranque. ¿Reiniciar de todos modos?</string>
     <string name="safe_mode_module_disabled">La instalación de módulos está desactivada en modo seguro</string>
@@ -303,7 +303,7 @@
     <string name="settings_enable_blur_summary">Activa el efecto de desenfoque en las barras superior e inferior.</string>
     <string name="settings_floating_bottom_bar">Barra inferior flotante</string>
     <string name="show_only_primary_user_apps">Mostrar solo aplicaciones del usuario principal</string>
-    <string name="settings_auto_jailbreak">Jailbreak automático</string>
+    <string name="settings_auto_jailbreak">TycoOn automático</string>
     <string name="settings_auto_jailbreak_summary">Usa Magica automáticamente para escalar privilegios cuando se detecte SELinux en modo permisivo al arrancar. Requiere conceder a esta aplicación el permiso de inicio automático.</string>
     <string name="settings_soft_reboot">Reinicio en caliente en lugar de reinicio completo</string>
     <string name="settings_soft_reboot_summary">Usa un reinicio en caliente en lugar de un reinicio completo al instalar, actualizar, activar o desactivar módulos.</string>

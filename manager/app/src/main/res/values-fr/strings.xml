@@ -212,8 +212,8 @@
     <string name="color_sakura">Sakura</string>
     <string name="color_amber">Ambre</string>
     <string name="reboot_soft">Redémarrage logiciel</string>
-    <string name="jailbreak_mode">Mode Jailbreak</string>
-    <string name="home_jailbreak">Jailbreak</string>
+    <string name="jailbreak_mode">Mode TycoOn</string>
+    <string name="home_jailbreak">TycoOn</string>
     <string name="jailbreak_timeout">Le jailbreak a peut-être échoué, consultez les journaux</string>
     <string name="settings_enable_predictive_back">Geste de retour prédictif</string>
     <string name="settings_enable_predictive_back_summary">Activez la prise en charge du geste de retour prédictif.</string>
@@ -232,7 +232,7 @@
     <string name="settings_enable_blur_summary">Activez l\'effet de flou pour les barres supérieures et inférieures</string>
     <string name="settings_floating_bottom_bar">Barre inférieure flottante</string>
     <string name="show_only_primary_user_apps">Afficher seulement les applis de l\'utilisateur principal</string>
-    <string name="settings_auto_jailbreak">Jailbreak automatique</string>
+    <string name="settings_auto_jailbreak">TycoOn automatique</string>
     <string name="settings_auto_jailbreak_summary">Utilisez automatiquement Magica pour l\'élévation de privilèges lorsque SELinux permissif est détecté au démarrage de l\'appareil. L\'autorisation de démarrage automatique devra être accordé à cette application.</string>
     <string name="allow_shell">Toujours accorder l\'accès root à Shell</string>
     <string name="allow_shell_summary">Autorisez toujours adb shell à appeler su. N\'activez cette option qu\'en cas de nécessité absolue.</string>
